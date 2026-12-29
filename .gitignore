@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+*.pyc
+# Optional large original source archives (not committed)
+Task1_Airbnb/Raw_Airbnb.zip
+Task2_Eurostat/output/eurostat_api_raw.csv
