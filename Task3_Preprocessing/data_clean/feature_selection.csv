@@ -1,0 +1,6 @@
+feature,cv_r2,gain,selected
+neighbourhood,0.158,0.158,True
+room_type,0.287,0.128,True
+long_stay,0.324,0.037,True
+city,0.329,0.004,False
+minimum_nights,0.33,0.002,False

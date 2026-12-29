@@ -1,0 +1,8 @@
+dataset: tour_occ_nin2m
+source_last_update: 20/10/26 23:00:00
+records: 19176
+regions: 274
+countries: 35
+years: 2020-2025
+missing_values: 0
+duplicates: 0
